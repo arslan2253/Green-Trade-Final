@@ -1,0 +1,28 @@
+🚀 GREENTRADE EXPO GO - QUICK START
+
+1. Install dependencies:
+   cd greentrade/mobile
+   npm install
+
+2. Start the app:
+   npm start
+
+3. On your phone:
+   - Open Expo Go app
+   - Scan the QR code shown in terminal
+   - App loads automatically
+
+⚠️  IMPORTANT: Your phone and computer must be on the SAME WiFi network!
+
+📚 For detailed setup, see: EXPO_GO_SETUP.md
+
+🔧 If connection fails:
+   - Check WiFi connection
+   - Try: npm start -- --tunnel
+   - Check firewall settings
+
+✅ Project now works with Expo Go!
+- ✓ Removed native react-native-maps
+- ✓ Replaced with text-based land info display
+- ✓ All other dependencies Expo Go compatible
+- ✓ Disabled native build configs

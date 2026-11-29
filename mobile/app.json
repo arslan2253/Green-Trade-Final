@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "GreenTrade",
+    "slug": "greentrade",
+    "scheme": "greentrade",
+    "version": "1.0.0",
+    "userInterfaceStyle": "automatic",
+    "primaryColor": "#1E5E3B",
+    "icon": "./assets/images/icon.png",
+    "plugins": [
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-sharing",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "GreenTrade uses the microphone so you can speak instead of typing."
+        }
+      ],
+      "expo-image",
+      "expo-font",
+      [
+        "expo-localization",
+        {
+          "supportsRTL": true
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F7F5EF",
+          "dark": {
+            "image": "./assets/images/splash-icon-dark.png",
+            "backgroundColor": "#0E1512"
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "supportsRTL": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.arhammuneer.greentrade",
+      "buildNumber": "1",
+      "deploymentTarget": "17.0",
+      "icon": {
+        "light": "./assets/images/icon.png",
+        "dark": "./assets/images/icon-dark.png",
+        "tinted": "./assets/images/icon-tinted.png"
+      }
+    },
+    "android": {
+      "package": "com.arhammuneer.greentrade",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "monochromeImage": "./assets/images/adaptive-icon-monochrome.png",
+        "backgroundColor": "#1E5E3B"
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    }
+  }
+}
